@@ -74,3 +74,11 @@ This project relates to my current study of locally machined bronze bushings. It
 Code, tests and documentation were prepared with help from Claude, an AI assistant by Anthropic. The author is responsible for the work.
 
 To cite it, use the "Cite this repository" button on GitHub or [CITATION.cff](CITATION.cff). Released under the [MIT Licence](LICENSE).
+
+
+## Related paper
+
+M. Gitonga, "Detecting wear in steam turbine journal bearings: hydrodynamic modelling of film, stability and the smallest wear depth that shaft-position and vibration sensors can reveal," preprint, December 2026. [Read the PDF](paper/Gitonga_2026_Journal_Bearing_Wear.pdf).
+
+The preprint has not been peer reviewed. It is shared under CC BY 4.0; the code in this repository keeps its own licence. The paper's own simulation and analysis scripts are not in this repository.
+

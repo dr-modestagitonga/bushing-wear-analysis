@@ -78,7 +78,7 @@ To cite it, use the "Cite this repository" button on GitHub or [CITATION.cff](CI
 
 ## Related paper
 
-M. Gitonga, "Detecting wear in steam turbine journal bearings: hydrodynamic modelling of film, stability and the smallest wear depth that shaft-position and vibration sensors can reveal," preprint, December 2026. [Read the PDF](paper/Gitonga_2026_Journal_Bearing_Wear.pdf).
+M. Gitonga, "Detecting wear in steam turbine journal bearings: hydrodynamic modelling of film, stability and the smallest wear depth that shaft-position and vibration sensors can reveal," preprint, December 2026. DOI: [10.6084/m9.figshare.35466931](https://doi.org/10.6084/m9.figshare.35466931). [Read the PDF](paper/Gitonga_2026_Journal_Bearing_Wear.pdf).
 
 The preprint has not been peer reviewed. It is shared under CC BY 4.0; the code in this repository keeps its own licence. The paper's own simulation and analysis scripts are not in this repository.
 
